@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FAQs • Vastu + Interior Colour Guide</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <div class="brand">
+        <div class="logo">❓</div>
+        <div>
+          <h1>FAQs</h1>
+          <p>Common questions + how to finalize paint shades confidently</p>
+        </div>
+      </div>
+
+      <nav class="nav no-print">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Room Guide</a>
+        <a href="palette.html">Palette</a>
+        <a href="faqs.html">FAQs</a>
+      </nav>
+
+      <div class="actions no-print">
+        <button class="btn" onclick="printPage()">Print / Save PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="card" style="margin:14px 0;">
+          <h3>How does “Print to PDF” work?</h3>
+          <p>
+            The button uses your browser’s built-in print dialog through <code>window.print()</code>.
+            In the print dialog, choose “Save as PDF”. 
+          </p>
+        </div>
+
+        <div class="card" style="margin:14px 0;">
+          <h3>Are online colours accurate?</h3>
+          <p>
+            Online shades can vary by screen calibration and lighting. Always confirm with a swatch/fandeck in your room’s lighting.
+          </p>
+        </div>
+
+        <div class="card" style="margin:14px 0;">
+          <h3>Where can I get official shade cards?</h3>
+          <p>
+            You can download brand shade cards from official directories and shade-card pages (links below).
+          </p>
+        </div>
+
+        <div class="footer">
+          <strong>Sources / Official references:</strong>
+          <ul>
+            <li>Browser print API: <a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/print" target="_blank" rel="noopener">MDN window.print</a></li>
+            <li>Asian Paints shade card directory: <a href="https://www.asianpaints.com/resources/tools/catalogue-directory.html" target="_blank" rel="noopener">Asian Paints Catalogue Directory</a></li>
+            <li>Asian Paints example shade pages: Coral Shell (0951), Milkshake (8012), White Clay (8620)</li>
+            <li>Berger example code page: Ivory Tower (3P0073)</li>
+            <li>Dulux India shade cards page + Eterna shadecard PDF</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="to-top no-print" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Vastu + Interior Colour Guide</title>
+  <meta name="description" content="Interior Designer colour guide for home walls and furniture, aligned with Vastu Shastra." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <div class="brand">
+        <div class="logo">🏠</div>
+        <div>
+          <h1>Vastu + Interior Colour Guide</h1>
+          <p>Walls + Furniture palettes • Room-wise guide • Brand shade codes • Print to PDF</p>
+        </div>
+      </div>
+
+      <nav class="nav no-print">
+        <a href="index.html">Home</a>
+        <a href="rooms.html">Room Guide</a>
+        <a href="palette.html">Palette</a>
+        <a href="faqs.html">FAQs</a>
+      </nav>
+
+      <div class="actions no-print">
+        <button class="btn" onclick="printPage()">Print / Save PDF</button>
+        <a class="btn primary" href="rooms.html">Start Room Guide</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h2>Calm, elegant colours — aligned with Vastu and real-world interior design.</h2>
+          <p>
+            Use this guide to choose <strong>wall colours</strong>, <strong>furniture finishes</strong>, and
+            <strong>accents</strong> for each room, with a direction-based Vastu logic.
+          </p>
+          <p class="note">
+            Print any page and choose “Save as PDF” in your browser’s print dialog.
+          </p>
+        </div>
+
+        <aside class="card">
+          <h3>Quick Direction Picker</h3>
+          <p class="small">Enter room direction + room type → get recommended colours instantly.</p>
+
+          <form id="vastuForm">
+            <div class="form-row">
+              <div>
+                <label for="direction">Room Direction</label>
+                <select id="direction" required>
+                  <option value="north">North</option>
+                  <option value="northeast">Northeast</option>
+                  <option value="east">East</option>
+                  <option value="southeast">Southeast</option>
+                  <option value="south">South</option>
+                  <option value="southwest">Southwest</option>
+                  <option value="west">West</option>
+                  <option value="northwest">Northwest</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="roomType">Room Type</label>
+                <select id="roomType">
+                  <option value="living">Living Room</option>
+                  <option value="bedroom">Bedroom</option>
+                  <option value="kitchen">Kitchen</option>
+                  <option value="study">Study</option>
+                  <option value="puja">Puja Room</option>
+                  <option value="bathroom">Bathroom</option>
+                </select>
+              </div>
+            </div>
+
+            <div style="margin-top:12px;">
+              <button class="btn primary" type="submit">Get Recommendation</button>
+            </div>
+          </form>
+
+          <div id="formOutput"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>How to use this website</h2>
+        <div class="grid-3">
+          <div class="card">
+            <h3>1) Start with Room Guide</h3>
+            <p>Pick your room and see best wall + furniture colours, accents, and what to avoid.</p>
+          </div>
+          <div class="card">
+            <h3>2) Confirm with Palette</h3>
+            <p>Browse curated swatches and brand shade codes for quick selection.</p>
+          </div>
+          <div class="card">
+            <h3>3) Print to PDF</h3>
+            <p>Use the “Print / Save PDF” button to generate a printable version.</p>
+          </div>
+        </div>
+
+        <div class="footer">
+          <strong>Tip:</strong> Keep walls light, let furniture ground the space, and use dark tones only as accents.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="to-top no-print" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+  <script src="app.js"></script>
+</body>
+</html>
